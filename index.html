@@ -1,0 +1,795 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Angel Sharma - AI/ML Student, Developer & Tech Enthusiast pursuing B.Tech ECE (AI & ML) at Galgotias University. Explores intelligent systems, web design, and digital innovation.">
+  <meta name="keywords" content="Angel Sharma, AI/ML, Developer, Portfolio, Galgotias University, B.Tech ECE, TensorFlow, Machine Learning, Web Developer">
+  <meta name="author" content="Angel Sharma">
+  <title>Angel Sharma | AI/ML Student & Developer Portfolio</title>
+  
+  <!-- Favicon Mock -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💜</text></svg>">
+  
+  <!-- Google Fonts: Space Grotesk (Headings) & Poppins (Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Lucide Icons for clean vector icon rendering -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Dynamic Starfield Background Canvas -->
+  <canvas id="starfield"></canvas>
+  
+  <!-- Floating Nebula Radial Blur Blobs -->
+  <div class="nebula nebula-purple"></div>
+  <div class="nebula nebula-cyan"></div>
+
+  <!-- STICKY NAVBAR -->
+  <header class="header" id="header">
+    <div class="header-container">
+      <a href="#home" class="logo">
+        <span class="logo-accent">&lt;</span>Angel<span class="logo-accent">.S /&gt;</span>
+      </a>
+      
+      <!-- Desktop Navigation links -->
+      <nav class="nav-menu" id="nav-menu">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#achievements" class="nav-link">Achievements</a>
+        <a href="#certifications" class="nav-link">Certifications</a>
+        <a href="#resume" class="nav-link">Resume</a>
+        <a href="#contact" class="nav-link contact-btn">Contact</a>
+      </nav>
+      
+      <!-- Mobile menu toggle -->
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle Menu">
+        <span class="bar bar-1"></span>
+        <span class="bar bar-2"></span>
+        <span class="bar bar-3"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    
+    <!-- 1. HERO SECTION -->
+    <section class="section hero" id="home">
+      <div class="hero-container">
+        <div class="hero-content">
+          <div class="hero-tag">
+            <span class="tag-glow"></span>
+            <span class="tag-text">Welcome to my Digital Space</span>
+          </div>
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Angel Sharma</span>
+          </h1>
+          <h2 class="hero-subtitle">
+            <span class="typed-text" id="typed-text"></span><span class="cursor">&nbsp;</span>
+          </h2>
+          <p class="hero-description">
+            “Building intelligent solutions with creativity, code, and innovation.”
+          </p>
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary glow-btn">
+              <span>View Projects</span>
+              <i data-lucide="arrow-right" class="btn-icon"></i>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <span>Contact Me</span>
+              <i data-lucide="mail" class="btn-icon"></i>
+            </a>
+          </div>
+        </div>
+        
+        <div class="hero-visual">
+          <div class="hero-art-container">
+            <div class="glowing-circle circle-1"></div>
+            <div class="glowing-circle circle-2"></div>
+            <div class="glowing-circle circle-3"></div>
+            <div class="interactive-glass-sphere">
+              <div class="sphere-core"></div>
+              <div class="sphere-grid"></div>
+              <div class="sphere-orbit">
+                <div class="satellite sat-1" title="AI"><i data-lucide="brain"></i></div>
+                <div class="satellite sat-2" title="ML"><i data-lucide="activity"></i></div>
+                <div class="satellite sat-3" title="Code"><i data-lucide="code"></i></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="scroll-indicator">
+        <a href="#about" aria-label="Scroll Down">
+          <span class="mouse">
+            <span class="wheel"></span>
+          </span>
+        </a>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT ME SECTION -->
+    <section class="section about" id="about">
+      <div class="container">
+        <h2 class="section-title" data-text="About Me">About Me</h2>
+        <div class="section-subtitle">A brief overview of who I am, where I study, and what drives my work</div>
+        
+        <div class="about-grid">
+          <div class="about-card-visual glass-card animate-on-scroll">
+            <div class="card-glow"></div>
+            <div class="visual-profile-card">
+              <div class="profile-avatar">
+                <i data-lucide="user-round" class="avatar-icon"></i>
+              </div>
+              <div class="profile-info">
+                <h3>Angel Sharma</h3>
+                <p>AI/ML Specialization</p>
+                <div class="profile-badge">Galgotias University</div>
+              </div>
+              <div class="profile-stats">
+                <div class="stat-item">
+                  <span class="stat-value">B.Tech</span>
+                  <span class="stat-label">ECE Degree</span>
+                </div>
+                <div class="stat-item">
+                  <span class="stat-value">2026</span>
+                  <span class="stat-label">Timeline</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="about-content animate-on-scroll">
+            <h3 class="about-heading">Innovating at the Intersection of ECE & AI</h3>
+            <p class="about-paragraph">
+              Hi, I’m <strong>Angel Sharma</strong>, an AI & ML student passionate about technology, innovation, and problem-solving. I enjoy building modern web experiences, exploring artificial intelligence, and working on creative tech projects.
+            </p>
+            <p class="about-paragraph">
+              Currently pursuing my <strong>B.Tech in ECE with a specialization in AIML</strong> at <strong>Galgotias University</strong>, I actively participate in technical communities, events, and collaborative projects that help me grow as a developer.
+            </p>
+            <div class="about-highlights">
+              <div class="highlight-item">
+                <div class="highlight-icon-wrapper purple">
+                  <i data-lucide="graduation-cap"></i>
+                </div>
+                <div>
+                  <h4>B.Tech ECE (AI & ML)</h4>
+                  <p>Galgotias University course studies focusing on intelligent networks, hardware-software integration, and cognitive models.</p>
+                </div>
+              </div>
+              
+              <div class="highlight-item">
+                <div class="highlight-icon-wrapper cyan">
+                  <i data-lucide="users"></i>
+                </div>
+                <div>
+                  <h4>Community Driven</h4>
+                  <p>Engaged in organizing technical forums, group bootcamps, and hackathons, encouraging interactive student learning.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SKILLS SECTION -->
+    <section class="section skills" id="skills">
+      <div class="container">
+        <h2 class="section-title" data-text="My Skills">Skills Section</h2>
+        <div class="section-subtitle">My technical stack categorized by domain, reflecting practical tools and concepts</div>
+        
+        <div class="skills-grid">
+          <!-- Programming -->
+          <div class="skills-category-card glass-card animate-on-scroll">
+            <div class="card-glow purple"></div>
+            <div class="category-header">
+              <i data-lucide="code-2" class="category-icon text-purple"></i>
+              <h3>Programming</h3>
+            </div>
+            <div class="skills-list">
+              <div class="skill-item">
+                <div class="skill-meta">
+                  <span class="skill-name">C++</span>
+                  <span class="skill-percent">Advanced</span>
+                </div>
+                <div class="skill-bar"><div class="skill-progress" style="width: 85%;"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-meta">
+                  <span class="skill-name">Python</span>
+                  <span class="skill-percent">Advanced</span>
+                </div>
+                <div class="skill-bar"><div class="skill-progress" style="width: 90%;"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-meta">
+                  <span class="skill-name">JavaScript</span>
+                  <span class="skill-percent">Intermediate</span>
+                </div>
+                <div class="skill-bar"><div class="skill-progress" style="width: 75%;"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-meta">
+                  <span class="skill-name">HTML/CSS</span>
+                  <span class="skill-percent">Expert</span>
+                </div>
+                <div class="skill-bar"><div class="skill-progress" style="width: 95%;"></div></div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- AI/ML -->
+          <div class="skills-category-card glass-card animate-on-scroll">
+            <div class="card-glow cyan"></div>
+            <div class="category-header">
+              <i data-lucide="brain-circuit" class="category-icon text-cyan"></i>
+              <h3>AI / ML</h3>
+            </div>
+            <div class="skills-list">
+              <div class="skill-item">
+                <div class="skill-meta">
+                  <span class="skill-name">Machine Learning</span>
+                  <span class="skill-percent">Intermediate</span>
+                </div>
+                <div class="skill-bar"><div class="skill-progress" style="width: 80%;"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-meta">
+                  <span class="skill-name">Data Analysis</span>
+                  <span class="skill-percent">Intermediate</span>
+                </div>
+                <div class="skill-bar"><div class="skill-progress" style="width: 82%;"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-meta">
+                  <span class="skill-name">TensorFlow</span>
+                  <span class="skill-percent">Familiar</span>
+                </div>
+                <div class="skill-bar"><div class="skill-progress" style="width: 65%;"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-meta">
+                  <span class="skill-name">Scikit-learn</span>
+                  <span class="skill-percent">Intermediate</span>
+                </div>
+                <div class="skill-bar"><div class="skill-progress" style="width: 78%;"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Web Development -->
+          <div class="skills-category-card glass-card animate-on-scroll">
+            <div class="card-glow purple"></div>
+            <div class="category-header">
+              <i data-lucide="layers" class="category-icon text-purple"></i>
+              <h3>Web Development</h3>
+            </div>
+            <div class="skills-list">
+              <div class="skill-item">
+                <div class="skill-meta">
+                  <span class="skill-name">React</span>
+                  <span class="skill-percent">Intermediate</span>
+                </div>
+                <div class="skill-bar"><div class="skill-progress" style="width: 70%;"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-meta">
+                  <span class="skill-name">Node.js</span>
+                  <span class="skill-percent">Familiar</span>
+                </div>
+                <div class="skill-bar"><div class="skill-progress" style="width: 60%;"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-meta">
+                  <span class="skill-name">Tailwind CSS</span>
+                  <span class="skill-percent">Expert</span>
+                </div>
+                <div class="skill-bar"><div class="skill-progress" style="width: 90%;"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-meta">
+                  <span class="skill-name">Responsive Design</span>
+                  <span class="skill-percent">Expert</span>
+                </div>
+                <div class="skill-bar"><div class="skill-progress" style="width: 95%;"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tools -->
+          <div class="skills-category-card glass-card animate-on-scroll">
+            <div class="card-glow cyan"></div>
+            <div class="category-header">
+              <i data-lucide="settings" class="category-icon text-cyan"></i>
+              <h3>Tools</h3>
+            </div>
+            <div class="skills-list">
+              <div class="skill-item">
+                <div class="skill-meta">
+                  <span class="skill-name">Git & GitHub</span>
+                  <span class="skill-percent">Advanced</span>
+                </div>
+                <div class="skill-bar"><div class="skill-progress" style="width: 88%;"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-meta">
+                  <span class="skill-name">VS Code</span>
+                  <span class="skill-percent">Expert</span>
+                </div>
+                <div class="skill-bar"><div class="skill-progress" style="width: 92%;"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-meta">
+                  <span class="skill-name">Canva</span>
+                  <span class="skill-percent">Advanced</span>
+                </div>
+                <div class="skill-bar"><div class="skill-progress" style="width: 85%;"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-meta">
+                  <span class="skill-name">Figma</span>
+                  <span class="skill-percent">Intermediate</span>
+                </div>
+                <div class="skill-bar"><div class="skill-progress" style="width: 72%;"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. PROJECTS SECTION -->
+    <section class="section projects" id="projects">
+      <div class="container">
+        <h2 class="section-title" data-text="My Projects">Projects Section</h2>
+        <div class="section-subtitle">A collection of custom developmental projects in Artificial Intelligence and Web Engineering</div>
+        
+        <div class="projects-layout">
+          <!-- Left Column: Standard Projects Grid -->
+          <div class="projects-grid">
+            
+            <!-- Project 1: Portfolio Website -->
+            <div class="project-card glass-card animate-on-scroll">
+              <div class="project-image-mock gradient-cyan">
+                <i data-lucide="layout" class="project-visual-icon"></i>
+                <div class="tech-badges">
+                  <span>HTML</span>
+                  <span>CSS</span>
+                  <span>JavaScript</span>
+                </div>
+              </div>
+              <div class="project-details">
+                <h3>Portfolio Website</h3>
+                <p>A modern, highly-responsive personal portfolio website designed to showcase skills, engineering projects, and certifications with deep aesthetic appeal.</p>
+                <div class="project-links">
+                  <a href="#home" class="proj-link"><i data-lucide="external-link"></i> Live Demo</a>
+                  <a href="https://github.com" target="_blank" rel="noopener" class="proj-link"><i data-lucide="github"></i> Codebase</a>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Project 2: AR/VR Puzzle Learning Game -->
+            <div class="project-card glass-card animate-on-scroll">
+              <div class="project-image-mock gradient-purple">
+                <i data-lucide="gamepad-2" class="project-visual-icon"></i>
+                <div class="tech-badges">
+                  <span>AR/VR</span>
+                  <span>Unity</span>
+                  <span>3D Assets</span>
+                </div>
+              </div>
+              <div class="project-details">
+                <h3>AR/VR Puzzle Learning Game</h3>
+                <p>An interactive, scenario-based learning game designed for children using immersive spatial VR/AR concepts to teach critical problem-solving and puzzle dynamics.</p>
+                <div class="project-links">
+                  <span class="proj-link-disabled"><i data-lucide="lock"></i> Concept Demo</span>
+                  <a href="https://github.com" target="_blank" rel="noopener" class="proj-link"><i data-lucide="github"></i> Codebase</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Project 3: Student Management System -->
+            <div class="project-card glass-card animate-on-scroll">
+              <div class="project-image-mock gradient-blue">
+                <i data-lucide="database" class="project-visual-icon"></i>
+                <div class="tech-badges">
+                  <span>React</span>
+                  <span>Node.js</span>
+                  <span>MongoDB</span>
+                </div>
+              </div>
+              <div class="project-details">
+                <h3>Student Management System</h3>
+                <p>A secure administrative web platform allowing institutional systems to track student indices, academic records, and detailed curriculum databases dynamically.</p>
+                <div class="project-links">
+                  <span class="proj-link-disabled"><i data-lucide="server"></i> Intranet Server</span>
+                  <a href="https://github.com" target="_blank" rel="noopener" class="proj-link"><i data-lucide="github"></i> Codebase</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Right Column: Premium AI Chatbot & Simulator Terminal -->
+          <div class="chatbot-simulator-column">
+            <div class="chatbot-showcase glass-card animate-on-scroll">
+              <div class="chatbot-intro">
+                <div class="icon-header-glow"><i data-lucide="message-square"></i></div>
+                <h3>Project Feature: AI Chatbot</h3>
+                <p>A smart chatbot that uses NLP concepts for interactive conversational automation. Try it live right now below! Click a quick question to query the chatbot simulator.</p>
+              </div>
+              
+              <!-- Live Terminal Simulator -->
+              <div class="chatbot-terminal">
+                <div class="terminal-bar">
+                  <div class="terminal-dots">
+                    <span class="dot red"></span>
+                    <span class="dot yellow"></span>
+                    <span class="dot green"></span>
+                  </div>
+                  <div class="terminal-title">angel_bot.exe</div>
+                  <div class="terminal-icon"><i data-lucide="terminal"></i></div>
+                </div>
+                
+                <div class="terminal-chat-area" id="terminal-chat-area">
+                  <div class="message system-msg">
+                    <div class="msg-avatar"><i data-lucide="cpu"></i></div>
+                    <div class="msg-bubble">
+                      Hello! I'm Angel's AI Chatbot Simulator. Ask me anything about Angel's skills or studies!
+                    </div>
+                  </div>
+                </div>
+                
+                <!-- Suggestions Bar -->
+                <div class="terminal-suggestions">
+                  <button class="chat-btn" data-query="degree">What is your B.Tech Degree?</button>
+                  <button class="chat-btn" data-query="skills">What are your top tech skills?</button>
+                  <button class="chat-btn" data-query="career">What is your AI/ML focus?</button>
+                  <button class="chat-btn" data-query="interest">What hobbies do you enjoy?</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. EXPERIENCE SECTION -->
+    <section class="section experience" id="experience">
+      <div class="container">
+        <h2 class="section-title" data-text="Experience">Experience Section</h2>
+        <div class="section-subtitle">My professional track record, community involvement, and project contributions</div>
+        
+        <div class="timeline-container">
+          <div class="timeline-track">
+            <div class="timeline-progress" id="timeline-progress"></div>
+          </div>
+          
+          <!-- Timeline Item 1 -->
+          <div class="timeline-item left-item animate-on-scroll">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content glass-card">
+              <div class="time-stamp">2024 - Present</div>
+              <h3 class="experience-title">IEEE Member</h3>
+              <p class="experience-description">
+                Active member contributing to technical events, workshops, and innovation-driven activities. Collaborating on university-led technological solutions and developing active communication systems for students.
+              </p>
+              <div class="exp-tags">
+                <span>IEEE Student Branch</span>
+                <span>Networking</span>
+                <span>Workshops</span>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Timeline Item 2 -->
+          <div class="timeline-item right-item animate-on-scroll">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content glass-card">
+              <div class="time-stamp">2024 - 2025</div>
+              <h3 class="experience-title">Event Host & Coordinator</h3>
+              <p class="experience-description">
+                Hosted bootcamps, group discussions, and collaborative student sessions focused on technology and communication skills. Guided over 100+ freshman students into programming paradigms.
+              </p>
+              <div class="exp-tags">
+                <span>Public Speaking</span>
+                <span>Coordination</span>
+                <span>Leadership</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Timeline Item 3 -->
+          <div class="timeline-item left-item animate-on-scroll">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content glass-card">
+              <div class="time-stamp">2023 - Present</div>
+              <h3 class="experience-title">AIML Projects</h3>
+              <p class="experience-description">
+                Worked on beginner-friendly AI/ML and web development projects to improve practical development skills. Developed multiple prediction datasets and worked heavily with neural net libraries like TensorFlow.
+              </p>
+              <div class="exp-tags">
+                <span>Scikit-Learn</span>
+                <span>Python</span>
+                <span>Machine Learning</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. ACHIEVEMENTS SECTION -->
+    <section class="section achievements" id="achievements">
+      <div class="container">
+        <h2 class="section-title" data-text="Achievements">Achievements Section</h2>
+        <div class="section-subtitle">Academic highlights, event success, and collaborative recognitions</div>
+        
+        <div class="achievements-grid">
+          <!-- Achievement 1 -->
+          <div class="achievement-card glass-card animate-on-scroll">
+            <div class="achievement-icon-box purple">
+              <i data-lucide="award"></i>
+            </div>
+            <h3>IEEE Community Member</h3>
+            <p>Recognized for active participation and organizational contributions towards advanced student-led research networks.</p>
+          </div>
+          
+          <!-- Achievement 2 -->
+          <div class="achievement-card glass-card animate-on-scroll">
+            <div class="achievement-icon-box cyan">
+              <i data-lucide="cpu"></i>
+            </div>
+            <h3>Participated in Technical Bootcamps</h3>
+            <p>Completed intensive B.Tech level neural computing and responsive architecture training bootcamps with distinction.</p>
+          </div>
+          
+          <!-- Achievement 3 -->
+          <div class="achievement-card glass-card animate-on-scroll">
+            <div class="achievement-icon-box purple">
+              <i data-lucide="message-square"></i>
+            </div>
+            <h3>Organized Group Discussions & Events</h3>
+            <p>Managed, structured, and presented interactive technology symposiums, guiding student communities on open-source toolkits.</p>
+          </div>
+
+          <!-- Achievement 4 -->
+          <div class="achievement-card glass-card animate-on-scroll">
+            <div class="achievement-icon-box cyan">
+              <i data-lucide="globe"></i>
+            </div>
+            <h3>Active in Innovation & Tech Communities</h3>
+            <p>Collaborated heavily in intercollegiate technical groups, driving development initiatives, logic hackathons, and design reviews.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. CERTIFICATIONS SECTION -->
+    <section class="section certifications" id="certifications">
+      <div class="container">
+        <h2 class="section-title" data-text="Certifications">Certifications</h2>
+        <div class="section-subtitle">Verified professional credentials certifying core technical training</div>
+        
+        <div class="certifications-grid">
+          <!-- Cert 1 -->
+          <div class="cert-card glass-card animate-on-scroll">
+            <div class="cert-glow"></div>
+            <div class="cert-header">
+              <i data-lucide="shield-check" class="cert-check"></i>
+              <span class="cert-date">Issued: 2024</span>
+            </div>
+            <h3>Introduction to Artificial Intelligence</h3>
+            <p class="cert-issuer">Authorized Board Certification</p>
+            <div class="cert-footer">
+              <span class="badge">AI Core</span>
+              <span class="badge">Cognitive Systems</span>
+            </div>
+          </div>
+          
+          <!-- Cert 2 -->
+          <div class="cert-card glass-card animate-on-scroll">
+            <div class="cert-glow"></div>
+            <div class="cert-header">
+              <i data-lucide="shield-check" class="cert-check"></i>
+              <span class="cert-date">Issued: 2024</span>
+            </div>
+            <h3>Web Development Fundamentals</h3>
+            <p class="cert-issuer">Frontend Engineering Core</p>
+            <div class="cert-footer">
+              <span class="badge">HTML5/CSS3</span>
+              <span class="badge">JS Logic</span>
+            </div>
+          </div>
+
+          <!-- Cert 3 -->
+          <div class="cert-card glass-card animate-on-scroll">
+            <div class="cert-glow"></div>
+            <div class="cert-header">
+              <i data-lucide="shield-check" class="cert-check"></i>
+              <span class="cert-date">Issued: 2023</span>
+            </div>
+            <h3>Python Programming</h3>
+            <p class="cert-issuer">Core Language Competency</p>
+            <div class="cert-footer">
+              <span class="badge">Data Structures</span>
+              <span class="badge">OOP Logic</span>
+            </div>
+          </div>
+
+          <!-- Cert 4 -->
+          <div class="cert-card glass-card animate-on-scroll">
+            <div class="cert-glow"></div>
+            <div class="cert-header">
+              <i data-lucide="shield-check" class="cert-check"></i>
+              <span class="cert-date">Issued: 2024</span>
+            </div>
+            <h3>Machine Learning Basics</h3>
+            <p class="cert-issuer">Statistical Models Board</p>
+            <div class="cert-footer">
+              <span class="badge">Scikit-Learn</span>
+              <span class="badge">Data Modeling</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. RESUME SECTION -->
+    <section class="section resume" id="resume">
+      <div class="container">
+        <h2 class="section-title" data-text="My Resume">Resume Section</h2>
+        
+        <div class="resume-wrapper glass-card animate-on-scroll">
+          <div class="resume-left">
+            <i data-lucide="file-text" class="resume-illustration-icon"></i>
+            <div class="resume-decorative-sheet"></div>
+          </div>
+          
+          <div class="resume-right">
+            <h3>Ready to explore my full profile?</h3>
+            <p>“Download my resume to know more about my technical skills, experience, and projects.”</p>
+            
+            <a href="data:text/plain;charset=utf-8,Angel%20Sharma%20-%20B.Tech%20ECE%20%28AI/ML%29%20-%20angelsharma@email.com%0A%0AProfessional%20Resume%20Placeholder%0APlease%20update%20with%20your%20actual%20PDF%20or%20Word%20file." download="Angel_Sharma_Resume.txt" class="btn btn-primary glow-btn" id="resume-download-btn">
+              <i data-lucide="download" class="btn-icon"></i>
+              <span>Download Resume</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. CONTACT SECTION -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <h2 class="section-title" data-text="Get In Touch">Contact</h2>
+        <div class="section-subtitle">Let's connect! Send a message, check out social indices, or drop an email.</div>
+        
+        <div class="contact-grid">
+          
+          <!-- Contact Channels Info -->
+          <div class="contact-info-panel animate-on-scroll">
+            <h3 class="contact-panel-title">Let’s connect and collaborate on exciting projects, technology, and innovative ideas.</h3>
+            
+            <div class="contact-details-cards">
+              <!-- Email Card -->
+              <div class="detail-card glass-card" id="email-card" title="Click to copy email address">
+                <div class="card-glow"></div>
+                <div class="icon-circle purple">
+                  <i data-lucide="mail"></i>
+                </div>
+                <div class="detail-texts">
+                  <span class="detail-label">Email Me</span>
+                  <span class="detail-value" id="email-value">angelsharma@email.com</span>
+                </div>
+                <div class="copy-badge" id="copy-badge"><i data-lucide="copy"></i> Copy</div>
+              </div>
+              
+              <!-- Location Card -->
+              <div class="detail-card glass-card">
+                <div class="icon-circle cyan">
+                  <i data-lucide="map-pin"></i>
+                </div>
+                <div class="detail-texts">
+                  <span class="detail-label">University Studies</span>
+                  <span class="detail-value">Galgotias University, NCR India</span>
+                </div>
+              </div>
+            </div>
+            
+            <div class="social-portal">
+              <h4>Social Indices</h4>
+              <div class="social-links-row">
+                <a href="https://linkedin.com" target="_blank" rel="noopener" class="social-btn glass-card" aria-label="LinkedIn Profile">
+                  <i data-lucide="linkedin"></i>
+                </a>
+                <a href="https://github.com" target="_blank" rel="noopener" class="social-btn glass-card" aria-label="GitHub Account">
+                  <i data-lucide="github"></i>
+                </a>
+                <a href="https://instagram.com" target="_blank" rel="noopener" class="social-btn glass-card" aria-label="Instagram Profile">
+                  <i data-lucide="instagram"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Contact Form Panel -->
+          <div class="contact-form-panel glass-card animate-on-scroll">
+            <div class="card-glow"></div>
+            <form id="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <input type="text" id="form-name" required placeholder=" " autocomplete="name">
+                  <label for="form-name">Full Name</label>
+                  <span class="input-glow"></span>
+                  <div class="validation-message">Please enter your name</div>
+                </div>
+                
+                <div class="form-group">
+                  <input type="email" id="form-email" required placeholder=" " autocomplete="email">
+                  <label for="form-email">Email Address</label>
+                  <span class="input-glow"></span>
+                  <div class="validation-message">Please enter a valid email address</div>
+                </div>
+              </div>
+              
+              <div class="form-group">
+                <input type="text" id="form-subject" required placeholder=" ">
+                <label for="form-subject">Subject</label>
+                <span class="input-glow"></span>
+                <div class="validation-message">Please enter a subject</div>
+              </div>
+              
+              <div class="form-group">
+                <textarea id="form-message" required placeholder=" " rows="5"></textarea>
+                <label for="form-message">Message Details</label>
+                <span class="input-glow"></span>
+                <div class="validation-message">Please write your message</div>
+              </div>
+              
+              <button type="submit" class="btn btn-primary submit-btn" id="submit-btn">
+                <span>Send Message</span>
+                <i data-lucide="send" class="btn-icon"></i>
+              </button>
+              
+              <div class="form-status-msg" id="form-status-msg"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <a href="#home" class="footer-logo">&lt;Angel.S /&gt;</a>
+        <p>B.Tech student specialized in Artificial Intelligence and Machine Learning. Crafting scalable architectures and clean models.</p>
+      </div>
+      
+      <div class="footer-copyright">
+        <p>&copy; 2026 Angel Sharma | Designed & Developed with passion 💜</p>
+      </div>
+    </div>
+    
+    <!-- Smooth Back To Top -->
+    <a href="#home" class="back-to-top" id="back-to-top" aria-label="Scroll to Top">
+      <i data-lucide="chevron-up"></i>
+    </a>
+  </footer>
+
+  <!-- Javascript Logic -->
+  <script src="script.js"></script>
+</body>
+</html>
